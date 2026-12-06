@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero.svg" alt="JOPHIN765" width="100%">
+  <img src="assets/hero.gif" alt="JOPHIN765" width="100%">
 </div>
 
 <p align="center">
@@ -15,7 +15,7 @@
 </p>
 
 <div align="center">
-  <img src="assets/divider.svg" alt="" width="100%">
+  <img src="assets/divider.gif" alt="" width="100%">
 </div>
 
 ## About
@@ -45,7 +45,7 @@ Most of my learning happens while fixing things I got wrong the first time. I re
 
 <div align="center">
   <a href="https://github.com/Jophin765/VELVET-BLUE">
-    <img src="assets/velvet-blue.svg" alt="VELVET BLUE — a Persona 3 Reload-inspired Windows desktop music player" width="100%">
+    <img src="assets/velvet-blue.gif" alt="VELVET BLUE — a Persona 3 Reload-inspired Windows desktop music player" width="100%">
   </a>
 </div>
 
@@ -122,17 +122,14 @@ These are the technologies I have actually worked with, and where I used them.
 
 ## Activity
 
-<p align="center">
-  <a href="https://github.com/Jophin765">
-    <img src="https://github-readme-stats.vercel.app/api?username=Jophin765&show_icons=true&hide_border=true&bg_color=0A1330&title_color=6FD7FF&icon_color=8A6BFF&text_color=C3D3F0&ring_color=2E6BFF&rank_icon=github" width="49%" alt="Jophin765's GitHub statistics">
-  </a>
+<div align="center">
   <a href="https://github.com/Jophin765?tab=repositories">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jophin765&layout=compact&langs_count=8&hide_border=true&bg_color=0A1330&title_color=6FD7FF&text_color=C3D3F0" width="41%" alt="Languages used across Jophin765's repositories">
+    <img src="assets/activity.svg" alt="Jophin765 — public repositories, languages by code share and the most recent push" width="100%">
   </a>
-</p>
+</div>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jophin765&bg_color=0A1330&color=C3D3F0&line=2E6BFF&point=6FD7FF&area=true&area_color=2E6BFF&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Jophin765's contribution activity graph">
+  <sub>Numbers read from the GitHub API &nbsp;·&nbsp; <a href="https://github.com/Jophin765">contribution activity on GitHub</a></sub>
 </p>
 
 ## A Last Note
@@ -144,5 +141,5 @@ But I like this way of learning — pick something that interests me, build it b
 If something here is useful to you, or you just want to talk about a project, my repositories are open.
 
 <div align="center">
-  <img src="assets/footer.svg" alt="" width="100%">
+  <img src="assets/footer.gif" alt="" width="100%">
 </div>
