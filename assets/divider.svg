@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 64" width="960" height="64" role="img" aria-hidden="true">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 56" width="960" height="56" aria-hidden="true" focusable="false">
   <defs>
-    <linearGradient id="dvL" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="dvL" gradientUnits="userSpaceOnUse" x1="40" y1="28" x2="448" y2="28">
       <stop offset="0" stop-color="#2E6BFF" stop-opacity="0"/>
-      <stop offset="0.75" stop-color="#2E6BFF" stop-opacity="0.75"/>
-      <stop offset="1" stop-color="#59E1FF" stop-opacity="1"/>
+      <stop offset="0.8" stop-color="#2E6BFF" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#59E1FF" stop-opacity="0.9"/>
     </linearGradient>
-    <linearGradient id="dvR" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#59E1FF" stop-opacity="1"/>
-      <stop offset="0.25" stop-color="#2E6BFF" stop-opacity="0.75"/>
+    <linearGradient id="dvR" gradientUnits="userSpaceOnUse" x1="512" y1="28" x2="920" y2="28">
+      <stop offset="0" stop-color="#59E1FF" stop-opacity="0.9"/>
+      <stop offset="0.2" stop-color="#2E6BFF" stop-opacity="0.6"/>
       <stop offset="1" stop-color="#2E6BFF" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="dvSpark" x1="0" y1="0" x2="1" y2="0">
@@ -20,49 +20,37 @@
     </filter>
   </defs>
   <style>
-    .dvSpark { animation: dvTravel 7s ease-in-out infinite; }
-    .dvSpark2 { animation: dvTravel 7s ease-in-out infinite; animation-delay: 3.5s; }
-    .dvPulse { animation: dvPulse 4.5s ease-in-out infinite; }
+    .dvSpark { animation: dvTravel 8s ease-in-out infinite; }
+    .dvSpark2 { animation: dvTravel 8s ease-in-out infinite; animation-delay: 4s; }
+    .dvPulse { animation: dvPulse 5s ease-in-out infinite; }
     @keyframes dvTravel {
       0% { transform: translateX(0); opacity: 0; }
-      12% { opacity: 1; }
-      88% { opacity: 1; }
-      100% { transform: translateX(760px); opacity: 0; }
+      14% { opacity: 1; }
+      86% { opacity: 1; }
+      100% { transform: translateX(300px); opacity: 0; }
     }
-    @keyframes dvPulse { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+    @keyframes dvPulse { 0%, 100% { opacity: 0.5; } 50% { opacity: 1; } }
     @media (prefers-reduced-motion: reduce) {
       .dvSpark, .dvSpark2, .dvPulse { animation: none; }
     }
   </style>
 
-  <rect width="960" height="64" fill="#04070F"/>
+  <rect width="960" height="56" fill="#04070F"/>
 
-  <!-- faint side ticks -->
-  <g stroke="#22406F" stroke-width="1">
-    <path d="M120 22V42"/>
-    <path d="M150 26V38"/>
-    <path d="M810 26V38"/>
-    <path d="M840 22V42"/>
-  </g>
+  <!-- rails -->
+  <path d="M40 28H448" stroke="url(#dvL)" stroke-width="1.2" fill="none"/>
+  <path d="M512 28H920" stroke="url(#dvR)" stroke-width="1.2" fill="none"/>
 
-  <!-- energy rails -->
-  <path d="M60 32H448" stroke="url(#dvL)" stroke-width="1.4" fill="none"/>
-  <path d="M512 32H900" stroke="url(#dvR)" stroke-width="1.4" fill="none"/>
-  <path d="M240 32H448" stroke="#59E1FF" stroke-opacity="0.45" stroke-width="1" fill="none"/>
-  <path d="M512 32H720" stroke="#59E1FF" stroke-opacity="0.45" stroke-width="1" fill="none"/>
-
-  <!-- travelling sparks -->
+  <!-- travelling light -->
   <g>
-    <rect class="dvSpark" x="60" y="31" width="80" height="2" fill="url(#dvSpark)" opacity="0"/>
-    <rect class="dvSpark2" x="60" y="31" width="80" height="2" fill="url(#dvSpark)" opacity="0"/>
+    <rect class="dvSpark" x="120" y="27" width="72" height="2" fill="url(#dvSpark)" opacity="0"/>
+    <rect class="dvSpark2" x="120" y="27" width="72" height="2" fill="url(#dvSpark)" opacity="0"/>
   </g>
 
   <!-- centre sigil -->
   <g class="dvPulse">
-    <rect x="462" y="22" width="20" height="20" fill="none" stroke="#59E1FF" stroke-width="1" transform="rotate(45 480 32)" opacity="0.55"/>
-    <rect x="470" y="26" width="12" height="12" fill="#59E1FF" transform="rotate(45 480 32)" filter="url(#dvGlow)" opacity="0.8"/>
-    <rect x="473.5" y="28.5" width="7" height="7" fill="#EAF6FF" transform="rotate(45 480 32)"/>
+    <rect x="464" y="12" width="32" height="32" fill="none" stroke="#59E1FF" stroke-opacity="0.35" stroke-width="1" transform="rotate(45 480 28)"/>
+    <rect x="472" y="20" width="16" height="16" fill="#59E1FF" opacity="0.75" transform="rotate(45 480 28)" filter="url(#dvGlow)"/>
+    <rect x="475" y="23" width="10" height="10" fill="#EAF6FF" transform="rotate(45 480 28)"/>
   </g>
-  <path d="M480 6V16" stroke="#59E1FF" stroke-opacity="0.5" stroke-width="1"/>
-  <path d="M480 48V58" stroke="#59E1FF" stroke-opacity="0.5" stroke-width="1"/>
 </svg>

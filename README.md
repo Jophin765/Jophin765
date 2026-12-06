@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero.svg" alt="JOPHIN765 — building things one project at a time" width="100%">
+  <img src="assets/hero.svg" alt="JOPHIN765" width="100%">
 </div>
 
 <p align="center">
@@ -12,11 +12,6 @@
   <a href="#stack"><b>STACK</b></a>
   &nbsp;·&nbsp;
   <a href="#activity"><b>ACTIVITY</b></a>
-</p>
-
-<p align="center">
-  <i>I learn by building things —&nbsp;then rebuilding them until they feel right.</i>
-  <img src="assets/caret.svg" alt="" width="8" height="13">
 </p>
 
 <div align="center">
@@ -44,10 +39,6 @@ Most of my learning happens while fixing things I got wrong the first time. I re
 
 </details>
 
-<div align="center">
-  <img src="assets/divider.svg" alt="" width="100%">
-</div>
-
 ## Featured Project
 
 ### VELVET BLUE
@@ -56,10 +47,11 @@ Most of my learning happens while fixing things I got wrong the first time. I re
   <a href="https://github.com/Jophin765/VELVET-BLUE">
     <img src="assets/velvet-blue.svg" alt="VELVET BLUE — a Persona 3 Reload-inspired Windows desktop music player" width="100%">
   </a>
-  <sub><b><a href="https://github.com/Jophin765/VELVET-BLUE">JOPHIN765 / VELVET-BLUE</a></b> &nbsp;·&nbsp; Python &nbsp;·&nbsp; Django &nbsp;·&nbsp; JavaScript &nbsp;·&nbsp; PyWebView</sub>
 </div>
 
-<br>
+<p align="center">
+  <sub><b><a href="https://github.com/Jophin765/VELVET-BLUE">JOPHIN765 / VELVET-BLUE</a></b> &nbsp;·&nbsp; Python &nbsp;·&nbsp; Django &nbsp;·&nbsp; JavaScript &nbsp;·&nbsp; PyWebView</sub>
+</p>
 
 VELVET BLUE is my first major personal project. It started because I loved the atmosphere of **Persona 3 Reload** — the impossible blue, the sharp type, the quiet between songs — and wanted a player for my own music that carried a little of that feeling.
 
@@ -101,10 +93,6 @@ It is a local-first Windows music player. The music stays on your machine, the a
 
 > VELVET BLUE is a fan project. It is not affiliated with, sponsored by or endorsed by Atlus or SEGA, and all Persona names and references belong to their owners.
 
-<div align="center">
-  <img src="assets/divider.svg" alt="" width="100%">
-</div>
-
 ## Other Projects
 
 | Project | What it is |
@@ -116,10 +104,6 @@ It is a local-first Windows music player. The music stays on your machine, the a
 <p align="center">
   <sub>More coursework and experiments live in <a href="https://github.com/Jophin765?tab=repositories">my repositories</a>.</sub>
 </p>
-
-<div align="center">
-  <img src="assets/divider.svg" alt="" width="100%">
-</div>
 
 ## Stack
 
@@ -136,14 +120,6 @@ These are the technologies I have actually worked with, and where I used them.
 | **SQL / MySQL** | Practice scripts, plus the database behind the Java project |
 | **Git & GitHub** | Version control, releases and this profile |
 
-<p align="center">
-  <sub>Still learning. This list grows when I've actually built something with a tool, not before.</sub>
-</p>
-
-<div align="center">
-  <img src="assets/divider.svg" alt="" width="100%">
-</div>
-
 ## Activity
 
 <p align="center">
@@ -159,10 +135,6 @@ These are the technologies I have actually worked with, and where I used them.
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jophin765&bg_color=0A1330&color=C3D3F0&line=2E6BFF&point=6FD7FF&area=true&area_color=2E6BFF&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Jophin765's contribution activity graph">
 </p>
 
-<div align="center">
-  <img src="assets/divider.svg" alt="" width="100%">
-</div>
-
 ## A Last Note
 
 I'm still early in this. There is a lot I don't know yet, and a lot of things I've built that I would probably do differently now.
@@ -172,9 +144,5 @@ But I like this way of learning — pick something that interests me, build it b
 If something here is useful to you, or you just want to talk about a project, my repositories are open.
 
 <div align="center">
-
-<img src="assets/footer.svg" alt="The next project awaits." width="100%">
-
-<sub>Designed and built by me, in midnight blue.</sub>
-
+  <img src="assets/footer.svg" alt="" width="100%">
 </div>
