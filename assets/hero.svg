@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" width="960" height="340" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">JOPHIN765</title>
+  <desc id="heroDesc">Midnight-blue banner. JOPHIN765 — building things one project at a time.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#03060E"/>
+      <stop offset="0.52" stop-color="#07112A"/>
+      <stop offset="1" stop-color="#0C1D42"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.55" stop-color="#EAF6FF"/>
+      <stop offset="1" stop-color="#9BE6FF"/>
+    </linearGradient>
+    <linearGradient id="lineFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#59E1FF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#59E1FF" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#59E1FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#59E1FF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#6EA8FF" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#59E1FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gridFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="0.7" stop-color="#FFFFFF" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#2E6BFF" stroke-opacity="0.22" stroke-width="0.6"/>
+    </pattern>
+    <mask id="gridMask">
+      <rect x="0" y="0" width="960" height="340" fill="url(#gridFade)"/>
+    </mask>
+    <filter id="titleGlow" x="-25%" y="-120%" width="150%" height="340%">
+      <feGaussianBlur stdDeviation="11"/>
+    </filter>
+    <clipPath id="frameClip">
+      <path d="M20 320V20H862L940 98V320Z"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .pulse { animation: pulse 5.5s ease-in-out infinite; }
+    .pulse2 { animation: pulse 7s ease-in-out infinite; animation-delay: 1.4s; }
+    .pulse3 { animation: pulse 6.2s ease-in-out infinite; animation-delay: 2.6s; }
+    .sweep { animation: sweep 11s linear infinite; }
+    .flow { stroke-dasharray: 3 11; animation: flow 7s linear infinite; }
+    .flow2 { stroke-dasharray: 2 16; animation: flow 9s linear infinite reverse; }
+    .breathe { animation: breathe 6s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 0.18; } 50% { opacity: 0.9; } }
+    @keyframes sweep { from { transform: translateX(-360px); } to { transform: translateX(1020px); } }
+    @keyframes flow { to { stroke-dashoffset: -140; } }
+    @keyframes breathe { 0%, 100% { opacity: 0.5; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse, .pulse2, .pulse3, .sweep, .flow, .flow2, .breathe { animation: none; }
+    }
+  </style>
+
+  <rect width="960" height="340" fill="url(#bg)"/>
+  <rect width="960" height="300" fill="url(#grid)" mask="url(#gridMask)"/>
+
+  <!-- angular light shards -->
+  <polygon points="960,0 960,158 806,0" fill="#0A1A3A" opacity="0.9"/>
+  <polygon points="960,0 960,86 878,0" fill="#122A55" opacity="0.55"/>
+  <path d="M802 0 960 158" fill="none" stroke="#2E6BFF" stroke-opacity="0.5" stroke-width="1"/>
+  <path d="M874 0 960 86" fill="none" stroke="#59E1FF" stroke-opacity="0.45" stroke-width="1"/>
+  <polygon points="0,340 0,244 96,340" fill="#081328"/>
+  <path d="M0 244 96 340" fill="none" stroke="#2E6BFF" stroke-opacity="0.4" stroke-width="1"/>
+
+  <!-- moving light -->
+  <g clip-path="url(#frameClip)">
+    <rect class="sweep" x="0" y="0" width="320" height="340" fill="url(#sweep)"/>
+  </g>
+
+  <!-- particles -->
+  <g fill="#59E1FF">
+    <circle class="pulse" cx="118" cy="112" r="1.6"/>
+    <circle class="pulse2" cx="214" cy="140" r="1.1"/>
+    <circle class="pulse3" cx="86" cy="212" r="1.3"/>
+    <circle class="pulse" cx="312" cy="76" r="1.2"/>
+    <circle class="pulse2" cx="742" cy="72" r="1.5"/>
+    <circle class="pulse3" cx="846" cy="212" r="1.2"/>
+    <circle class="pulse" cx="792" cy="268" r="1.4"/>
+    <circle class="pulse2" cx="662" cy="118" r="1"/>
+    <circle class="pulse3" cx="530" cy="76" r="1.1"/>
+    <circle class="pulse" cx="386" cy="262" r="1.3"/>
+    <circle class="pulse2" cx="176" cy="288" r="1"/>
+    <circle class="pulse3" cx="900" cy="132" r="1.4"/>
+  </g>
+  <g fill="#8A6BFF" opacity="0.75">
+    <circle class="pulse2" cx="262" cy="196" r="1.1"/>
+    <circle class="pulse3" cx="700" cy="212" r="1.2"/>
+    <circle class="pulse" cx="880" cy="80" r="1"/>
+  </g>
+
+  <!-- frame -->
+  <path d="M20 320V20H862L940 98V320Z" fill="none" stroke="#1D3868" stroke-width="1.2"/>
+  <path d="M28 312V28H856L932 104V312Z" fill="none" stroke="#59E1FF" stroke-opacity="0.14" stroke-width="0.8"/>
+
+  <!-- top hairline + labels -->
+  <path d="M44 84H916" stroke="#1B3563" stroke-width="1" fill="none"/>
+  <path class="flow" d="M44 84H916" stroke="#59E1FF" stroke-opacity="0.4" stroke-width="1" fill="none"/>
+  <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" letter-spacing="3.4" fill="#7A93B8">
+    <text x="44" y="68">DEVELOPER PROFILE</text>
+    <text x="916" y="68" text-anchor="end">FAN-MADE / PERSONA-INSPIRED</text>
+  </g>
+  <rect x="44" y="76" width="54" height="2" fill="#2E6BFF" opacity="0.7"/>
+  <rect x="862" y="76" width="54" height="2" fill="#2E6BFF" opacity="0.7"/>
+
+  <!-- corner marks -->
+  <path d="M20 62V20H62" fill="none" stroke="#59E1FF" stroke-width="2"/>
+  <path d="M898 320H940V278" fill="none" stroke="#59E1FF" stroke-width="2"/>
+
+  <!-- title -->
+  <g text-anchor="middle" font-family="'Arial Black', 'Helvetica Neue', Impact, Arial, sans-serif" font-weight="900">
+    <text x="476" y="204" font-size="90" letter-spacing="9" fill="#2E9BFF" opacity="0.45" filter="url(#titleGlow)">JOPHIN765</text>
+    <text x="476" y="204" font-size="90" letter-spacing="9" fill="url(#titleGrad)">JOPHIN765</text>
+  </g>
+
+  <!-- rule with diamond -->
+  <path d="M330 122H450" stroke="url(#lineFade)" stroke-width="1.4" fill="none"/>
+  <path d="M510 122H630" stroke="url(#lineFade)" stroke-width="1.4" fill="none"/>
+  <g class="breathe">
+    <rect x="474" y="116" width="12" height="12" fill="#59E1FF" transform="rotate(45 480 122)"/>
+  </g>
+  <g fill="#59E1FF" opacity="0.5">
+    <rect x="300" y="120.5" width="4" height="3"/>
+    <rect x="656" y="120.5" width="4" height="3"/>
+  </g>
+
+  <!-- subtitle -->
+  <text x="480" y="254" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="17" letter-spacing="5" fill="#A6C2E4">BUILDING THINGS ONE PROJECT AT A TIME</text>
+
+  <!-- data strip -->
+  <path d="M44 288H916" stroke="#1D3868" stroke-width="1" fill="none"/>
+  <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="3" fill="#6C88AD">
+    <text x="44" y="310">COMPUTER SCIENCE GRADUATE</text>
+    <text x="916" y="310" text-anchor="end">BUILDING VELVET BLUE</text>
+  </g>
+  <g fill="#59E1FF" opacity="0.45">
+    <rect x="472" y="305" width="4" height="4" transform="rotate(45 474 307)"/>
+    <rect x="486" y="305" width="4" height="4" transform="rotate(45 488 307)"/>
+  </g>
+</svg>

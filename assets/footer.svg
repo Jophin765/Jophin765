@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 200" width="960" height="200" role="img" aria-labelledby="ftTitle">
+  <title id="ftTitle">The next project awaits.</title>
+  <defs>
+    <linearGradient id="ftBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#04070F"/>
+      <stop offset="0.65" stop-color="#061027"/>
+      <stop offset="1" stop-color="#07132C"/>
+    </linearGradient>
+    <radialGradient id="ftGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2E6BFF" stop-opacity="0.5"/>
+      <stop offset="0.55" stop-color="#2E6BFF" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#2E6BFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ftRule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#59E1FF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#59E1FF" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#59E1FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ftText" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#7DD9FF"/>
+    </linearGradient>
+    <filter id="ftTextGlow" x="-20%" y="-80%" width="140%" height="300%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+
+  <style>
+    .ftRise { animation: ftRise 9s linear infinite; }
+    .ftRise2 { animation: ftRise 11s linear infinite; animation-delay: 3s; }
+    .ftBreathe { animation: ftBreathe 6s ease-in-out infinite; }
+    @keyframes ftRise {
+      0% { transform: translateY(10px); opacity: 0; }
+      25% { opacity: 0.9; }
+      100% { transform: translateY(-58px); opacity: 0; }
+    }
+    @keyframes ftBreathe { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .ftRise, .ftRise2, .ftBreathe { animation: none; }
+    }
+  </style>
+
+  <rect width="960" height="200" fill="url(#ftBg)"/>
+  <ellipse cx="480" cy="168" rx="380" ry="86" fill="url(#ftGlow)"/>
+
+  <!-- side geometry -->
+  <g fill="none" stroke="#1D3868" stroke-width="1">
+    <path d="M0 132 74 58H156"/>
+    <path d="M960 132 886 58H804"/>
+    <path d="M0 156 52 104H118"/>
+    <path d="M960 156 908 104H842"/>
+  </g>
+  <g fill="none" stroke="#59E1FF" stroke-opacity="0.35" stroke-width="1">
+    <path d="M22 138 84 76"/>
+    <path d="M938 138 876 76"/>
+  </g>
+  <g fill="#59E1FF">
+    <rect x="146" y="55" width="6" height="6" opacity="0.6"/>
+    <rect x="808" y="55" width="6" height="6" opacity="0.6"/>
+  </g>
+
+  <!-- rising motes -->
+  <g fill="#59E1FF">
+    <circle class="ftRise" cx="330" cy="150" r="1.4"/>
+    <circle class="ftRise2" cx="412" cy="162" r="1"/>
+    <circle class="ftRise" cx="560" cy="158" r="1.2"/>
+    <circle class="ftRise2" cx="642" cy="146" r="1.5"/>
+    <circle class="ftRise" cx="214" cy="140" r="1"/>
+    <circle class="ftRise2" cx="752" cy="152" r="1.2"/>
+  </g>
+  <g fill="#8A6BFF" opacity="0.8">
+    <circle class="ftRise2" cx="480" cy="164" r="1.1"/>
+    <circle class="ftRise" cx="286" cy="156" r="1"/>
+  </g>
+
+  <!-- headline -->
+  <text x="480" y="88" text-anchor="middle" font-family="'Arial Black', 'Helvetica Neue', Impact, Arial, sans-serif" font-size="24" font-weight="900" letter-spacing="8" fill="#2E6BFF" opacity="0.55" filter="url(#ftTextGlow)">THE NEXT PROJECT AWAITS.</text>
+  <text x="480" y="88" text-anchor="middle" font-family="'Arial Black', 'Helvetica Neue', Impact, Arial, sans-serif" font-size="24" font-weight="900" letter-spacing="8" fill="url(#ftText)">THE NEXT PROJECT AWAITS.</text>
+
+  <g class="ftBreathe">
+    <path d="M420 110H540" stroke="url(#ftRule)" stroke-width="1.2" fill="none"/>
+  </g>
+
+  <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.6" letter-spacing="3.2" fill="#5F7BA3" text-anchor="middle">
+    <text x="480" y="134">JOPHIN765 · GITHUB.COM/JOPHIN765</text>
+  </g>
+
+  <path d="M60 178H900" stroke="url(#ftRule)" stroke-width="1" fill="none" opacity="0.55"/>
+  <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.4" letter-spacing="2.6" fill="#3E5A80" text-anchor="middle">
+    <text x="480" y="194">MIDNIGHT INTERFACE / END OF TRANSMISSION</text>
+  </g>
+</svg>
