@@ -48,33 +48,33 @@
 
     <text x="480" y="142" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" letter-spacing="1.6" fill="#8FB7DE">PYTHON</text>
     <rect x="620" y="138" width="250" height="5" fill="#12233F"/>
-    <rect x="620" y="138" width="75.9" height="5" fill="#59E1FF" opacity="0.9"/>
-    <text x="908" y="142" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" fill="#59E1FF">30%</text>
+    <rect x="620" y="138" width="86.3" height="5" fill="#59E1FF" opacity="0.9"/>
+    <text x="908" y="142" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" fill="#59E1FF">35%</text>
     <text x="480" y="169" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" letter-spacing="1.6" fill="#8FB7DE">JAVASCRIPT</text>
     <rect x="620" y="165" width="250" height="5" fill="#12233F"/>
-    <rect x="620" y="165" width="72.8" height="5" fill="#2E6BFF" opacity="0.9"/>
-    <text x="908" y="169" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" fill="#59E1FF">29%</text>
+    <rect x="620" y="165" width="58.9" height="5" fill="#2E6BFF" opacity="0.9"/>
+    <text x="908" y="169" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" fill="#59E1FF">24%</text>
     <text x="480" y="196" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" letter-spacing="1.6" fill="#8FB7DE">TYPESCRIPT</text>
     <rect x="620" y="192" width="250" height="5" fill="#12233F"/>
-    <rect x="620" y="192" width="68.9" height="5" fill="#8A6BFF" opacity="0.9"/>
-    <text x="908" y="196" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" fill="#59E1FF">28%</text>
-    <text x="480" y="223" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" letter-spacing="1.6" fill="#8FB7DE">CSS</text>
+    <rect x="620" y="192" width="55.7" height="5" fill="#8A6BFF" opacity="0.9"/>
+    <text x="908" y="196" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" fill="#59E1FF">22%</text>
+    <text x="480" y="223" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" letter-spacing="1.6" fill="#8FB7DE">HTML</text>
     <rect x="620" y="219" width="250" height="5" fill="#12233F"/>
-    <rect x="620" y="219" width="17.1" height="5" fill="#59E1FF" opacity="0.9"/>
-    <text x="908" y="223" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" fill="#59E1FF">7%</text>
-    <text x="480" y="250" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" letter-spacing="1.6" fill="#8FB7DE">HTML</text>
+    <rect x="620" y="219" width="24.3" height="5" fill="#59E1FF" opacity="0.9"/>
+    <text x="908" y="223" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" fill="#59E1FF">10%</text>
+    <text x="480" y="250" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" letter-spacing="1.6" fill="#8FB7DE">CSS</text>
     <rect x="620" y="246" width="250" height="5" fill="#12233F"/>
-    <rect x="620" y="246" width="13.7" height="5" fill="#2E6BFF" opacity="0.9"/>
-    <text x="908" y="250" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" fill="#59E1FF">5%</text>
+    <rect x="620" y="246" width="23.4" height="5" fill="#2E6BFF" opacity="0.9"/>
+    <text x="908" y="250" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.4" fill="#59E1FF">9%</text>
 
   <text x="52" y="136" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" letter-spacing="2.2" fill="#5A779E">PUBLIC REPOSITORIES</text>
-  <text x="420" y="160" text-anchor="end" font-family="'Arial Black', 'Helvetica Neue', Impact, Arial, sans-serif" font-size="34" font-weight="900" fill="url(#numGrad)">8</text>
+  <text x="420" y="160" text-anchor="end" font-family="'Arial Black', 'Helvetica Neue', Impact, Arial, sans-serif" font-size="34" font-weight="900" fill="url(#numGrad)">9</text>
   <text x="52" y="182" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" letter-spacing="2.2" fill="#5A779E">LANGUAGES IN USE</text>
   <text x="420" y="206" text-anchor="end" font-family="'Arial Black', 'Helvetica Neue', Impact, Arial, sans-serif" font-size="34" font-weight="900" fill="url(#numGrad)">9</text>
   <text x="52" y="228" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.8" letter-spacing="2.2" fill="#5A779E">LAST PUSH</text>
-  <text x="420" y="252" text-anchor="end" font-family="'Arial Black', 'Helvetica Neue', Impact, Arial, sans-serif" font-size="24" font-weight="900" fill="url(#numGrad)">2026-12-06</text>
+  <text x="420" y="252" text-anchor="end" font-family="'Arial Black', 'Helvetica Neue', Impact, Arial, sans-serif" font-size="24" font-weight="900" fill="url(#numGrad)">2026-12-14</text>
 
   <path d="M0 282H908" stroke="#16294E" stroke-width="1" fill="none"/>
   <text x="30" y="305" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" letter-spacing="2.2" fill="#4E6B92">GENERATED FROM THE GITHUB API</text>
-  <text x="908" y="305" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" letter-spacing="2.2" fill="#59E1FF" opacity="0.85">UPDATED 2026-12-07</text>
+  <text x="908" y="305" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.6" letter-spacing="2.2" fill="#59E1FF" opacity="0.85">UPDATED 2026-12-14</text>
 </svg>
